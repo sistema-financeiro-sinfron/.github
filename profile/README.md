@@ -19,6 +19,12 @@
   </tr>
 </table>
 
+### 🧭 Ciclo de vida do projeto
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/ciclo.svg" width="100%" alt="Ciclo de vida do projeto: 1 Necessidade e Concepção (etapa atual), 2 Requisitos, 3 Arquitetura e Design, 4 Construção, 5 Integração e Testes, 6 Implantação, 7 Operação, 8 Manutenção, 9 Retirada" />
+</p>
+
 ### 🔄 Como trabalhamos
 
 <p align="center">
@@ -44,6 +50,18 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/stack.svg" width="100%" alt="Stack: Java no back-end, Angular no front-end, Python nas automações, MySQL no banco de dados, Git e GitHub no código e na gestão" />
+</p>
+
+### 🎨 Nossa marca
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/marca/logo-azul.svg" width="49%" alt="Logo do Sinfron em fundo azul" />
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/marca/logo-branca.svg" width="49%" alt="Logo do Sinfron em fundo branco" />
+</p>
+
+<p align="center">
+  Um templo grego com colunas que viram um gráfico subindo.<br/>
+  <a href="https://github.com/sistema-financeiro-sinfron/.github/tree/main/marca"><b>Ver e baixar todas as logos</b></a>
 </p>
 
 <p align="center">
