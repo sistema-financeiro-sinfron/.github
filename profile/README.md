@@ -43,7 +43,7 @@
 ### 🧰 Stack
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/stack.svg" width="100%" alt="Stack: Java no back-end, Angular no front-end, Python nas automações, Git e GitHub" />
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/stack.svg" width="100%" alt="Stack: Java no back-end, Angular no front-end, Python nas automações, MySQL no banco de dados, Git e GitHub no código e na gestão" />
 </p>
 
 <p align="center">
