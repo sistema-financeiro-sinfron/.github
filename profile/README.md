@@ -1,57 +1,69 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/capa.svg" width="100%" alt="Sinfron: sistema financeiro sólido, seguro e escalável. Status: Concepção" />
+</p>
 
-# Sinfron
+<h3 align="center">Um produto financeiro de verdade, construído como laboratório de engenharia.</h3>
 
-**Um sistema financeiro sólido, construído com engenharia de verdade.**
+### 🎯 Nosso propósito
 
-![Status](https://img.shields.io/badge/status-em_estrutura%C3%A7%C3%A3o-F2A900?style=flat-square)
-![Contribuição](https://img.shields.io/badge/mudan%C3%A7as-via_pull_request-2EA44F?style=flat-square)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💰 O produto</h4>
+      <p>Um <b>sistema financeiro</b> sólido, seguro e escalável, em que a informação é íntegra e dá para confiar no resultado.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧪 A engenharia</h4>
+      <p>Um <b>laboratório real</b> para aplicar as práticas, ferramentas e metodologias mais usadas no mercado e elevar o nível técnico a cada entrega.</p>
+    </td>
+  </tr>
+</table>
 
-</div>
+### 🧭 Ciclo de vida do projeto
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/ciclo.svg" width="100%" alt="Ciclo de vida do projeto: 1 Necessidade e Concepção (etapa atual), 2 Requisitos, 3 Arquitetura e Design, 4 Construção, 5 Integração e Testes, 6 Implantação, 7 Operação, 8 Manutenção, 9 Retirada" />
+</p>
 
-## 🎯 Nosso propósito
+### 🔄 Como trabalhamos
 
-O Sinfron nasceu com dois objetivos que andam juntos:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/fluxo.svg" width="100%" alt="Fluxo de trabalho: Epic, PBI, branch, pull request, revisão e main" />
+</p>
 
-- **O produto:** construir um sistema financeiro sólido, seguro e escalável.
-- **A engenharia:** usar esse desenvolvimento como laboratório real para aplicar as práticas, ferramentas e metodologias mais usadas no mercado.
-
-Cada entrega melhora o sistema e também quem o constrói.
-
-## 🔄 Como trabalhamos
-
-- **Planejamento ágil:** o trabalho é organizado em Epics e dividido em PBIs, os itens do backlog.
-- **Tudo por pull request:** nenhuma mudança vai direto para a branch principal.
-- **Revisão obrigatória:** o código passa por revisão antes de entrar.
-- **Segurança desde o início:** o GitHub verifica senhas expostas e dependências vulneráveis.
+- **Planejamento ágil:** Epics divididos em PBIs, os itens do backlog.
+- **Revisão obrigatória:** nenhuma mudança vai direto para a branch principal.
+- **Segurança desde o início:** verificação de senhas expostas e de dependências vulneráveis.
 - **Documentação junto do código:** decisões importantes ficam registradas.
 
-## 📦 Repositórios
+### 📦 Repositórios
 
-| Repositório | O que você encontra | Situação |
+| Repositório | O que você encontra | Status |
 | --- | --- | --- |
-| [`sinfron`](https://github.com/sistema-financeiro-sinfron/sinfron) | O sistema: back-end e front-end | 🟡 Em estruturação |
+| [**sinfron**](https://github.com/sistema-financeiro-sinfron/sinfron) | O sistema: back-end e front-end | 🔵 Concepção |
 
 <!-- Para adicionar um repositório, copie a linha abaixo para a tabela:
-| [`nome`](https://github.com/sistema-financeiro-sinfron/nome) | O que ele guarda | 🟡 Em estruturação |
+| [**nome**](https://github.com/sistema-financeiro-sinfron/nome) | O que ele guarda | 🔵 Concepção |
 -->
 
-## 🛠️ Stack e ferramentas
+### 🧰 Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-0F0F11?style=for-the-badge&logo=angular&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/stack.svg" width="100%" alt="Stack: Java no back-end, Angular no front-end, Python nas automações, MySQL no banco de dados, Git e GitHub no código e na gestão" />
+</p>
 
-**Java** no back-end, **Angular** no front-end e **Python** nas automações. A stack cresce junto com o projeto.
+### 🎨 Nossa marca
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/marca/logo-azul.svg" width="49%" alt="Logo do Sinfron em fundo azul" />
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/marca/logo-branca.svg" width="49%" alt="Logo do Sinfron em fundo branco" />
+</p>
 
-<div align="center">
+<p align="center">
+  Um templo grego com colunas que viram um gráfico subindo.<br/>
+  <a href="https://github.com/sistema-financeiro-sinfron/.github/tree/main/marca"><b>Ver e baixar todas as logos</b></a>
+</p>
 
-Feito para aprender, construído para durar.
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/rodape.svg" width="100%" alt="Feito para aprender, construído para durar." />
+</p>
