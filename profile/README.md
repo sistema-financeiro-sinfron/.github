@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/capa.svg" width="100%" alt="Sinfron: sistema financeiro sólido, seguro e escalável. Status: Concepção" />
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/capa.svg" width="100%" alt="Sinfron: sistema financeiro sólido, seguro e escalável. Status: Arquitetura e Design" />
 </p>
 
 <h3 align="center">Um produto financeiro de verdade, construído como laboratório de engenharia.</h3>
@@ -22,7 +22,20 @@
 ### 🧭 Ciclo de vida do projeto
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/ciclo.svg" width="100%" alt="Ciclo de vida do projeto: 1 Necessidade e Concepção (etapa atual), 2 Requisitos, 3 Arquitetura e Design, 4 Construção, 5 Integração e Testes, 6 Implantação, 7 Operação, 8 Manutenção, 9 Retirada" />
+  <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/ciclo.svg" width="100%" alt="Ciclo de vida do projeto: 1 Necessidade e Concepção (pronta), 2 Requisitos (pronta), 3 Arquitetura e Design (etapa atual), 4 Construção, 5 Integração e Testes, 6 Implantação, 7 Operação, 8 Manutenção, 9 Retirada" />
+</p>
+
+### 🏛️ Arquitetura
+
+<p align="center">
+  <a href="https://sistema-financeiro-sinfron.github.io/archify/">
+    <img src="https://raw.githubusercontent.com/sistema-financeiro-sinfron/.github/main/profile/assets/arquitetura.png" width="100%" alt="Site da arquitetura do Sinfron, com o diagrama de contêineres: aplicativo, servidor, automações, banco de dados e cópia de segurança" />
+  </a>
+</p>
+
+<p align="center">
+  Veja quem usa o sistema, as partes que rodam e como elas conversam.<br/>
+  <a href="https://sistema-financeiro-sinfron.github.io/archify/"><b>Abrir o site da arquitetura</b></a>
 </p>
 
 ### 🔄 Como trabalhamos
@@ -40,10 +53,11 @@
 
 | Repositório | O que você encontra | Status |
 | --- | --- | --- |
-| [**sinfron**](https://github.com/sistema-financeiro-sinfron/sinfron) | O sistema: back-end e front-end | 🔵 Concepção |
+| [**sinfron**](https://github.com/sistema-financeiro-sinfron/sinfron) | O sistema: back-end e front-end | 🔵 Arquitetura e Design |
+| [**archify**](https://github.com/sistema-financeiro-sinfron/archify) | O site da arquitetura: diagramas C4 e tecnologias | 🟢 [No ar](https://sistema-financeiro-sinfron.github.io/archify/) |
 
 <!-- Para adicionar um repositório, copie a linha abaixo para a tabela:
-| [**nome**](https://github.com/sistema-financeiro-sinfron/nome) | O que ele guarda | 🔵 Concepção |
+| [**nome**](https://github.com/sistema-financeiro-sinfron/nome) | O que ele guarda | 🔵 Arquitetura e Design |
 -->
 
 ### 🧰 Stack
